@@ -1,6 +1,6 @@
 #AI-Powered Workplace Productivity Assistant
 Welcome to the AI-Powered Workplce Productivity Assistant repository!This project is developed as part of the AI skills Acceleration program (JHB Week)
-The goal of this project is to build a cohesive, AI-driven pipeline thaat automats daily adminitrative tasks, ensuring better workingplace efficiency, srong prompt engineering practices, and ethical AI utilization
+The goal of this project is to build a cohesive, AI-driven pipeline that automats daily adminitrative tasks, ensuring better workingplace efficiency, srong prompt engineering practices, and ethical AI utilization
 
 # Core Features & Pipeline
 
